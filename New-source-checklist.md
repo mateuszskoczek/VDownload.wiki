@@ -1,3 +1,0 @@
-## SubscriptionView
-
-- Handle icon
